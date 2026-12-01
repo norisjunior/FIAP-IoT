@@ -3,7 +3,7 @@
 #include <Arduino.h>
 #include "FastIMU.h"
 #include <Wire.h>
-#include <Gestos-FIAP_inferencing.h>   // a SUA biblioteca
+#include <MovimentoGestos_inferencing.h>   // a SUA biblioteca
 
 /* ---- Pinos ---- */
 #define SDA_PIN      22

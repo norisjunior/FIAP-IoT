@@ -64,11 +64,11 @@ perto de 0.
 
 ### 2. O data forwarder (5 min)
 
-1. No Studio: **Create new project** → `Gestos-FIAP`, público. O forwarder só escolhe um projeto
-   que já existe, e o nome vira o `#include` (`Gestos-FIAP_inferencing.h`).
+1. No Studio: **Create new project** → `MovimentoGestos`, público. O forwarder só escolhe um
+   projeto que já existe, e o nome vira o `#include` (`MovimentoGestos_inferencing.h`).
 2. **Feche o Monitor Serial**: o forwarder precisa da porta.
 3. Num terminal: `edge-impulse-data-forwarder`.
-4. Entre com a conta do Edge Impulse e escolha o projeto `Gestos-FIAP`.
+4. Entre com a conta do Edge Impulse e escolha o projeto `MovimentoGestos`.
 5. Os nomes dos eixos, separados por vírgula: `ax,ay,az,gx,gy,gz`.
 6. Um nome para a placa (o do grupo).
 
@@ -118,8 +118,8 @@ Pronto quando a acurácia e a matriz de confusão estão anotadas.
 
 1. **Deployment** → **Arduino library** → **Build**. Vem um `.zip`.
 2. Coloque o `.zip` em `gestos-placa/lib/` e **descompacte ali mesmo**: a pasta
-   `Gestos-FIAP_inferencing/` fica dentro de `lib/`.
-3. Se o projeto tiver outro nome, troque o `#include <Gestos-FIAP_inferencing.h>` do
+   `MovimentoGestos_inferencing/` fica dentro de `lib/`.
+3. Se o projeto tiver outro nome, troque o `#include <MovimentoGestos_inferencing.h>` do
    `gestos-placa.cpp` pelo nome da pasta.
 4. Compile e grave. **A primeira compilação leva uns 6 minutos** (o SDK inteiro; num notebook
    mais lento, mais): enquanto isso, anote o acerto do passo 5.
@@ -168,7 +168,7 @@ cima-baixo         features: N us   rede: N us   anomalia: N us
 | o forwarder não acha a frequência | a placa ainda está calibrando: espere a linha "MPU iniciado" e rode de novo |
 | `Erro: MPU não encontrado` | o chip é o MPU6050: troque `MPU6500 mpu;` por `MPU6050 mpu;` |
 | `No such file or directory` num arquivo do `edge-impulse-sdk` | o caminho da pasta passou de 260 letras: leve o repositório para perto da raiz (`C:\IoT\`) |
-| `Gestos-FIAP_inferencing.h: No such file` | a biblioteca não foi descompactada em `lib/`, ou o projeto tem outro nome (passo 6.3) |
+| `MovimentoGestos_inferencing.h: No such file` | a biblioteca não foi descompactada em `lib/`, ou o projeto tem outro nome (passo 6.3) |
 | `Erro: no Studio, a janela tem que ser de 1000 ms, com os 6 eixos` | o impulse tem outra janela, ou foi feito com outros eixos: confira `ax,ay,az,gx,gy,gz` e o Window size |
 | o LED não acende, e o Monitor mostra o gesto certo | o nome da classe no Studio não é um dos três de `acionarSaida()` |
 | o Monitor só mostra `uncertain` | as notas não chegam a 0,8: mais gravações, ou gestos mais diferentes entre si |
