@@ -87,5 +87,5 @@ Sem Wokwi: não existe peça INMP441 no simulador.
 ---
 
 > **Se alguém perguntar por que o `INMP441.hpp` existe:** o
-> [app36-0-mic-SOM](../../app36-Audio/app36-0-mic-SOM/) (material de apoio, fora do roteiro) lê o microfone sem
+> [app36-0-mic-SOM](../../extras/app36-Audio/app36-0-mic-SOM/) (material de apoio, fora do roteiro) lê o microfone sem
 > ele, e o gráfico sai picotado.

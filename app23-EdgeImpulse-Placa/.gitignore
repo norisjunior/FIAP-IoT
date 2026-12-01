@@ -1,0 +1,7 @@
+.pio
+.vscode
+
+# Biblioteca do Edge Impulse do gestos-placa: e a de cada grupo (o projeto
+# do grupo no Studio). Nem o .zip nem a pasta descompactada vao para o Git.
+gestos-placa/lib/
+gestos-placa/*.zip
